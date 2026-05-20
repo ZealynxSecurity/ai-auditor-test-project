@@ -18,16 +18,12 @@ contract UnsafeToken {
         emit Transfer(address(0), to, amount);
     }
 
-    // BUG 5: No slippage protection on swap-like function
-    // Anyone can call with any minOut, including 0
     function swapForETH(uint256 tokenAmount, uint256 minOut) external {
         require(balanceOf[msg.sender] >= tokenAmount, "Insufficient balance");
         balanceOf[msg.sender] -= tokenAmount;
         totalSupply -= tokenAmount;
 
-        // Missing: require(minOut > 0, "Slippage too high")
-        // Missing: deadline parameter
-        uint256 ethOut = tokenAmount / 1000; // simplified pricing
+        uint256 ethOut = tokenAmount / 1000;
 
         (bool success, ) = msg.sender.call{value: ethOut}("");
         require(success, "ETH transfer failed");

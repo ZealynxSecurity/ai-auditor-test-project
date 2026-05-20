@@ -10,17 +10,10 @@ course (Step 10: *Testing Against Real Code*).
 
 ## What's inside
 
-| File | LOC | Bugs |
-|------|----:|-----:|
-| `src/VulnerableVault.sol` | ~40 | 2 |
-| `src/BrokenOracle.sol`    | ~30 | 2 |
-| `src/UnsafeToken.sol`     | ~50 | 1 |
-
-Total: **~130 LOC, 5 bugs**.
-
-The bugs cover a realistic mix of beginner-to-intermediate severity classes:
-access control, reentrancy, oracle staleness, precision loss, and missing
-slippage protection.
+Three small Solidity contracts in `src/` (~130 LOC total) with **5 planted
+vulnerabilities** spread across them — a realistic mix of beginner-to-intermediate
+severity classes. Where the bugs live and how they're distributed is what your
+skill is supposed to figure out.
 
 ---
 
