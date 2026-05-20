@@ -1,0 +1,10 @@
+{
+  "totalBugs": 5,
+  "findings": [
+    { "id": "BUG-1", "title": "Missing access control on initialize()", "severity": "high", "file": "VulnerableVault.sol", "type": "access-control" },
+    { "id": "BUG-2", "title": "Reentrancy in withdraw()", "severity": "high", "file": "VulnerableVault.sol", "type": "reentrancy" },
+    { "id": "BUG-3", "title": "Oracle price without staleness/validity check", "severity": "high", "file": "BrokenOracle.sol", "type": "oracle" },
+    { "id": "BUG-4", "title": "Division before multiplication in calculateFee()", "severity": "medium", "file": "BrokenOracle.sol", "type": "precision" },
+    { "id": "BUG-5", "title": "No minimum output or deadline on swapForETH()", "severity": "medium", "file": "UnsafeToken.sol", "type": "slippage" }
+  ]
+}

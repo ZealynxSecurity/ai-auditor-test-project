@@ -1,0 +1,18 @@
+# Foundry
+out/
+cache/
+broadcast/
+
+# OS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+
+# Local skills directory (students copy their own in)
+.claude/
+
+# Dependencies (none expected, but just in case)
+lib/
+node_modules/
